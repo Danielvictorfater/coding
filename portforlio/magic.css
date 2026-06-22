@@ -1,0 +1,31 @@
+nav, header and footer {
+    display: block;
+}
+ body {
+    line-height: 50px;
+    margin: 0%;
+ }
+
+nav {
+    display: flex;
+    gap: 1200px;
+}
+
+.logo {
+    text-align: center;
+}
+.middle {
+    text-align: center;
+    background-color:  rgb(12, 154, 236);
+    background-size: 100px;
+
+}
+
+button {
+    color: azure;
+    background-color: blue;
+    border-radius: 25px;
+}
+.about {
+    text-align: center;
+}
